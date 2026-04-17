@@ -1,0 +1,1492 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F2A7BE" />
+  <meta name="description" content="Lic. Wanda Claucich, Fonoaudióloga. Evaluación, diagnóstico y tratamiento de trastornos de la comunicación, lenguaje, voz, audición y más." />
+
+  <title>Lic. Wanda Claucich | Fonoaudióloga</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --pink:#F2A7BE;
+      --lilac:#C9B8E8;
+      --sage:#A8C5A0;
+      --peach:#F5C8A8;
+
+      --ink:#1f1b1d;
+      --muted:#5c5559;
+      --bg:#fff9fb;
+
+      --shadow: 0 12px 30px rgba(31, 27, 29, .08);
+      --shadow-soft: 0 10px 24px rgba(31, 27, 29, .06);
+
+      --radius-lg: 22px;
+
+      --container: 1120px;
+      --pad-x: 16px;
+
+      --title: "Playfair Display", serif;
+      --body: "DM Sans", system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+
+      --ring: 0 0 0 4px rgba(242,167,190,.35);
+
+      --wa: #25D366;
+      --wa-dark: #1FAE57;
+    }
+
+    *{ box-sizing:border-box; }
+    html, body{ height:100%; }
+
+    body{
+      margin:0;
+      font-family:var(--body);
+      color:var(--ink);
+      background:
+        radial-gradient(900px 300px at 10% 8%, rgba(242,167,190,.16), transparent 65%),
+        radial-gradient(900px 340px at 90% 18%, rgba(201,184,232,.16), transparent 62%),
+        radial-gradient(900px 340px at 30% 90%, rgba(168,197,160,.12), transparent 60%),
+        radial-gradient(2px 2px at 12% 18%, rgba(242,167,190,.42), transparent 60%),
+        radial-gradient(2px 2px at 38% 12%, rgba(242,167,190,.36), transparent 60%),
+        radial-gradient(2px 2px at 62% 22%, rgba(242,167,190,.32), transparent 60%),
+        radial-gradient(2px 2px at 84% 16%, rgba(242,167,190,.36), transparent 60%),
+        radial-gradient(2px 2px at 18% 72%, rgba(242,167,190,.32), transparent 60%),
+        radial-gradient(2px 2px at 52% 78%, rgba(242,167,190,.28), transparent 60%),
+        radial-gradient(2px 2px at 80% 74%, rgba(242,167,190,.30), transparent 60%),
+        var(--bg);
+      line-height:1.55;
+      overflow-x:hidden;
+      position: relative;
+    }
+
+    /* =============================================
+       DECORACIÓN ROSADA LATERAL / FONDO
+       ============================================= */
+
+    /* Flores SVG laterales fijas en el fondo */
+    body::before {
+      content: "";
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 120px;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        /* Flor grande izquierda arriba */
+        radial-gradient(circle 18px at 28px 80px, rgba(242,167,190,.55), transparent 70%),
+        radial-gradient(circle 12px at 10px 70px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 12px at 46px 70px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 12px at 28px 54px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 12px at 28px 106px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 7px at 28px 80px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Flor pequeña izquierda */
+        radial-gradient(circle 12px at 65px 200px, rgba(242,167,190,.45), transparent 70%),
+        radial-gradient(circle 8px at 52px 192px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 8px at 78px 192px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 8px at 65px 180px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 8px at 65px 212px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 5px at 65px 200px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Línea vertical decorativa */
+        linear-gradient(to bottom, transparent 10%, rgba(242,167,190,.18) 40%, rgba(242,167,190,.22) 60%, transparent 90%),
+
+        /* Flor mediana izquierda medio */
+        radial-gradient(circle 14px at 30px 420px, rgba(242,167,190,.50), transparent 70%),
+        radial-gradient(circle 10px at 16px 410px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 10px at 44px 410px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 10px at 30px 400px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 10px at 30px 440px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 6px at 30px 420px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Flor pequeña izquierda abajo */
+        radial-gradient(circle 10px at 70px 620px, rgba(201,184,232,.45), transparent 70%),
+        radial-gradient(circle 7px at 58px 613px, rgba(201,184,232,.28), transparent 70%),
+        radial-gradient(circle 7px at 82px 613px, rgba(201,184,232,.28), transparent 70%),
+        radial-gradient(circle 7px at 70px 603px, rgba(201,184,232,.28), transparent 70%),
+        radial-gradient(circle 7px at 70px 633px, rgba(201,184,232,.28), transparent 70%),
+        radial-gradient(circle 4px at 70px 620px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Puntitos dispersos */
+        radial-gradient(circle 3px at 20px 320px, rgba(242,167,190,.50), transparent 70%),
+        radial-gradient(circle 3px at 80px 500px, rgba(242,167,190,.40), transparent 70%),
+        radial-gradient(circle 3px at 35px 700px, rgba(242,167,190,.45), transparent 70%),
+        radial-gradient(circle 4px at 15px 850px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 3px at 90px 350px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 4px at 55px 780px, rgba(242,167,190,.40), transparent 70%);
+      background-size: 120px 100%;
+      background-repeat: no-repeat;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      right: 0;
+      top: 0;
+      width: 120px;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        /* Flor grande derecha arriba */
+        radial-gradient(circle 18px at 92px 100px, rgba(242,167,190,.55), transparent 70%),
+        radial-gradient(circle 12px at 74px 90px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 12px at 110px 90px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 12px at 92px 74px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 12px at 92px 126px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 7px at 92px 100px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Flor pequeña derecha */
+        radial-gradient(circle 11px at 40px 240px, rgba(242,167,190,.45), transparent 70%),
+        radial-gradient(circle 7px at 27px 232px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 7px at 53px 232px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 7px at 40px 222px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 7px at 40px 258px, rgba(242,167,190,.28), transparent 70%),
+        radial-gradient(circle 4px at 40px 240px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Línea vertical decorativa */
+        linear-gradient(to bottom, transparent 10%, rgba(242,167,190,.18) 40%, rgba(242,167,190,.22) 60%, transparent 90%),
+
+        /* Flor mediana derecha medio */
+        radial-gradient(circle 15px at 85px 460px, rgba(242,167,190,.50), transparent 70%),
+        radial-gradient(circle 10px at 70px 450px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 10px at 100px 450px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 10px at 85px 440px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 10px at 85px 480px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 6px at 85px 460px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Flor lila derecha abajo */
+        radial-gradient(circle 13px at 50px 650px, rgba(201,184,232,.50), transparent 70%),
+        radial-gradient(circle 9px at 37px 641px, rgba(201,184,232,.30), transparent 70%),
+        radial-gradient(circle 9px at 63px 641px, rgba(201,184,232,.30), transparent 70%),
+        radial-gradient(circle 9px at 50px 631px, rgba(201,184,232,.30), transparent 70%),
+        radial-gradient(circle 9px at 50px 669px, rgba(201,184,232,.30), transparent 70%),
+        radial-gradient(circle 5px at 50px 650px, rgba(255,220,230,.90), transparent 70%),
+
+        /* Puntitos dispersos */
+        radial-gradient(circle 3px at 100px 340px, rgba(242,167,190,.50), transparent 70%),
+        radial-gradient(circle 4px at 30px 520px, rgba(242,167,190,.40), transparent 70%),
+        radial-gradient(circle 3px at 80px 730px, rgba(242,167,190,.45), transparent 70%),
+        radial-gradient(circle 4px at 110px 870px, rgba(242,167,190,.35), transparent 70%),
+        radial-gradient(circle 3px at 20px 400px, rgba(242,167,190,.30), transparent 70%),
+        radial-gradient(circle 4px at 60px 800px, rgba(242,167,190,.40), transparent 70%);
+      background-size: 120px 100%;
+      background-repeat: no-repeat;
+    }
+
+    /* SVG floral lateral izquierdo animado */
+    .deco-left, .deco-right {
+      position: fixed;
+      top: 0;
+      height: 100vh;
+      width: 110px;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.7;
+    }
+    .deco-left { left: 0; }
+    .deco-right { right: 0; transform: scaleX(-1); }
+
+    @media (max-width: 768px) {
+      .deco-left, .deco-right { width: 60px; opacity: 0.5; }
+    }
+    @media (max-width: 480px) {
+      .deco-left, .deco-right { display: none; }
+    }
+
+    a{ color:inherit; }
+    img{ max-width:100%; display:block; }
+
+    .container{
+      width:min(var(--container), calc(100% - (var(--pad-x) * 2)));
+      margin-inline:auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .section{ padding: 34px 0; }
+    @media (min-width: 880px){
+      .section{ padding: 44px 0; }
+    }
+
+    /* Header */
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 249, 251, .74);
+      border-bottom: 1px solid rgba(31, 27, 29, .06);
+    }
+    .topbar-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding: 12px 0;
+      gap: 12px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      text-decoration:none;
+      min-width: 0;
+    }
+    .brand-mark{
+      width:36px;
+      height:36px;
+      border-radius: 14px;
+      background:
+        radial-gradient(16px 16px at 30% 30%, rgba(255,255,255,.9), transparent 55%),
+        radial-gradient(22px 22px at 70% 70%, rgba(255,255,255,.55), transparent 60%),
+        linear-gradient(135deg, rgba(242,167,190,.95), rgba(201,184,232,.9));
+      box-shadow: 0 10px 22px rgba(201,184,232,.22);
+      border: 1px solid rgba(31,27,29,.06);
+      flex: 0 0 auto;
+    }
+    .brand-title{
+      font-family:var(--title);
+      font-weight:700;
+      letter-spacing:.2px;
+      font-size: 16px;
+      margin:0;
+      line-height:1.15;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+    .brand-subtitle{
+      margin:0;
+      font-size: 12.5px;
+      color: var(--muted);
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .nav{ display:flex; align-items:center; gap: 10px; }
+    .nav a{
+      display:none;
+      text-decoration:none;
+      font-size: 14px;
+      color: rgba(31,27,29,.88);
+      padding:10px 10px;
+      border-radius: 12px;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .nav a:hover{
+      background: rgba(242,167,190,.14);
+      transform: translateY(-1px);
+    }
+    @media (min-width: 880px){
+      .nav a{ display:inline-flex; }
+    }
+
+    /* Buttons */
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      font-weight: 700;
+      letter-spacing:.2px;
+      border: 1px solid rgba(31,27,29,.10);
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      user-select:none;
+      -webkit-tap-highlight-color: transparent;
+      cursor:pointer;
+      white-space:nowrap;
+    }
+    .btn:focus-visible{ outline:none; box-shadow: var(--ring); }
+    .btn-primary{
+      background: rgba(242,167,190,.92);
+      box-shadow: 0 14px 30px rgba(242,167,190,.22);
+    }
+    .btn-primary:hover{ transform: translateY(-1px); box-shadow: 0 18px 34px rgba(242,167,190,.28); }
+    .btn-ghost{ background: rgba(255,255,255,.72); }
+    .btn-ghost:hover{ transform: translateY(-1px); box-shadow: var(--shadow-soft); }
+
+    .btn-maps{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      background: rgba(201,184,232,.35);
+      border: 1px solid rgba(31,27,29,.12);
+      box-shadow: 0 14px 28px rgba(201,184,232,.16);
+      padding: 11px 16px;
+      border-radius: 14px;
+      text-decoration:none;
+      font-weight: 700;
+      letter-spacing:.2px;
+      transition: transform .18s ease, box-shadow .18s ease;
+      user-select:none;
+      -webkit-tap-highlight-color: transparent;
+      cursor:pointer;
+      white-space:nowrap;
+      font-family: var(--body);
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .btn-maps:hover{
+      transform: translateY(-1px);
+      box-shadow: 0 18px 34px rgba(201,184,232,.22);
+    }
+
+    /* Hero */
+    .hero{ padding: 22px 0 28px; }
+    @media (min-width: 880px){
+      .hero{ padding: 28px 0 34px; }
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      align-items:stretch;
+    }
+    @media (min-width: 980px){
+      .hero-grid{
+        grid-template-columns: 1.15fr .85fr;
+        gap: 18px;
+        align-items:center;
+      }
+    }
+
+    .hero-card{
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(31,27,29,.08);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 18px;
+      position:relative;
+      overflow:hidden;
+    }
+    @media (min-width: 880px){
+      .hero-card{ padding: 22px; }
+    }
+
+    .blob{
+      position:absolute;
+      inset:auto auto -120px -140px;
+      width: 300px;
+      height: 300px;
+      background: rgba(168,197,160,.20);
+      border-radius: 52% 48% 55% 45% / 45% 60% 40% 55%;
+      transform: rotate(-10deg);
+      pointer-events:none;
+    }
+    .blob2{
+      position:absolute;
+      inset: -130px -150px auto auto;
+      width: 320px;
+      height: 320px;
+      background: rgba(201,184,232,.20);
+      border-radius: 45% 55% 40% 60% / 55% 45% 58% 42%;
+      transform: rotate(18deg);
+      pointer-events:none;
+    }
+
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: rgba(31,27,29,.82);
+      background: rgba(245,200,168,.26);
+      border: 1px solid rgba(31,27,29,.06);
+      padding: 7px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      width: fit-content;
+    }
+    .dot{
+      width:10px;height:10px;border-radius:999px;
+      background: var(--sage);
+      box-shadow: 0 0 0 4px rgba(168,197,160,.18);
+      flex:0 0 auto;
+    }
+
+    h1{
+      font-family: var(--title);
+      font-size: clamp(28px, 5vw, 46px);
+      line-height: 1.08;
+      margin: 0 0 10px;
+      letter-spacing: .2px;
+    }
+    .hero-lead{
+      margin: 0 0 14px;
+      color: rgba(31,27,29,.78);
+      font-size: 16px;
+      max-width: 62ch;
+    }
+    .hero-actions{
+      display:flex;
+      gap: 10px;
+      flex-wrap:wrap;
+      margin-top: 8px;
+    }
+
+    .info-panel{
+      border-radius: var(--radius-lg);
+      background: rgba(255,255,255,.65);
+      border: 1px solid rgba(31,27,29,.08);
+      box-shadow: var(--shadow-soft);
+      padding: 16px;
+      display:flex;
+      flex-direction:column;
+      gap: 12px;
+      overflow:hidden;
+      position:relative;
+    }
+    @media (min-width: 980px){
+      .info-panel{ padding: 18px; }
+    }
+
+    .profile{
+      display:flex;
+      gap: 12px;
+      align-items:center;
+    }
+
+    .avatar-photo{
+      width:56px;
+      height:56px;
+      border-radius:18px;
+      border: 1px solid rgba(31,27,29,.08);
+      box-shadow: 0 12px 26px rgba(31,27,29,.10);
+      object-fit: cover;
+      flex: 0 0 auto;
+      background: rgba(242,167,190,.14);
+    }
+
+    .hero-photo{
+      width:100%;
+      height: 220px;
+      border-radius: 18px;
+      border: 1px solid rgba(31,27,29,.08);
+      box-shadow: 0 18px 34px rgba(31,27,29,.10);
+      object-fit: cover;
+      background: rgba(242,167,190,.10);
+    }
+    @media (min-width: 980px){
+      .hero-photo{ height: 240px; }
+    }
+
+    .profile h2{
+      font-family: var(--title);
+      font-size: 19px;
+      margin:0;
+      line-height:1.15;
+    }
+    .profile p{
+      margin:4px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .mini-list{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .mini-item{
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+      padding: 11px 12px;
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(31,27,29,.06);
+      border-radius: 16px;
+    }
+    .icon{
+      width: 34px;
+      height: 34px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      flex: 0 0 auto;
+      background: rgba(201,184,232,.30);
+      border: 1px solid rgba(31,27,29,.06);
+    }
+    .mini-item strong{
+      display:block;
+      font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+    .mini-item span{
+      display:block;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .section-head{
+      display:flex;
+      flex-direction:column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 880px){
+      .section-head{
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:flex-end;
+        gap: 14px;
+        margin-bottom: 16px;
+      }
+    }
+    .section-head h3{
+      font-family: var(--title);
+      font-size: clamp(21px, 3.2vw, 30px);
+      line-height: 1.15;
+      margin:0;
+    }
+    .section-head p{
+      margin:0;
+      color: rgba(31,27,29,.72);
+      max-width: 74ch;
+    }
+
+    .grid-2{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 880px){
+      .grid-2{ grid-template-columns: 1fr 1fr; gap: 16px; }
+    }
+
+    .panel{
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(31,27,29,.08);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 16px;
+    }
+    @media (min-width: 880px){
+      .panel{ padding: 18px; }
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 640px){
+      .cards{ grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 980px){
+      .cards{ grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card{
+      background: rgba(255,255,255,.78);
+      border: 1px solid rgba(31,27,29,.08);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 14px;
+      transition: transform .18s ease, box-shadow .18s ease;
+      min-height: 132px;
+    }
+    .card:hover{ transform: translateY(-2px); box-shadow: 0 16px 34px rgba(31,27,29,.08); }
+    .card-top{ display:flex; align-items:flex-start; gap: 12px; }
+    .card-icon{
+      width: 42px;
+      height: 42px;
+      border-radius: 16px;
+      display:grid;
+      place-items:center;
+      border: 1px solid rgba(31,27,29,.07);
+      background: rgba(201,184,232,.26);
+      flex: 0 0 auto;
+    }
+    .card h4{ margin:0; font-size: 16px; }
+    .card p{ margin: 6px 0 0; color: rgba(31,27,29,.72); font-size: 14px; }
+    .card .chip{
+      margin-top: 10px;
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(31,27,29,.06);
+      background: rgba(245,200,168,.22);
+      font-weight: 700;
+      font-size: 12.5px;
+      color: rgba(31,27,29,.78);
+    }
+
+    .schedule{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items:stretch;
+    }
+    @media (min-width: 880px){
+      .schedule{ grid-template-columns: 1.1fr .9fr; gap: 16px; }
+    }
+    .highlight{
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      background:
+        radial-gradient(350px 160px at 20% 20%, rgba(242,167,190,.20), transparent 70%),
+        radial-gradient(360px 160px at 70% 60%, rgba(168,197,160,.16), transparent 70%),
+        rgba(255,255,255,.75);
+      border: 1px solid rgba(31,27,29,.08);
+      box-shadow: var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .highlight h4{
+      font-family: var(--title);
+      font-size: 21px;
+      margin: 0 0 6px;
+      line-height:1.15;
+    }
+    .highlight p{ margin: 0 0 10px; color: rgba(31,27,29,.74); }
+
+    .schedule-bullets{ display:grid; gap: 8px; margin-top: 10px; }
+    .bullet{
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+      padding: 11px 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(31,27,29,.06);
+    }
+    .bullet .b-ico{
+      width: 34px; height: 34px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      background: rgba(168,197,160,.20);
+      border: 1px solid rgba(31,27,29,.06);
+      flex:0 0 auto;
+    }
+    .bullet strong{ display:block; font-size: 13.5px; }
+    .bullet span{ display:block; font-size: 13px; color: var(--muted); }
+
+    .steps{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      counter-reset: step;
+    }
+    @media (min-width: 740px){
+      .steps{ grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px){
+      .steps{ grid-template-columns: 1fr 1fr 1fr 1fr; }
+    }
+    .step{
+      background: rgba(255,255,255,.78);
+      border: 1px solid rgba(31,27,29,.08);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 14px;
+      position:relative;
+      overflow:hidden;
+      min-height: 140px;
+    }
+    .step::before{
+      counter-increment: step;
+      content: counter(step);
+      position:absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      font-weight: 800;
+      background: rgba(201,184,232,.28);
+      border: 1px solid rgba(31,27,29,.06);
+      color: rgba(31,27,29,.82);
+    }
+    .step h4{ margin: 0 0 8px; font-size: 16px; padding-right: 44px; }
+    .step p{ margin:0; font-size: 14px; color: rgba(31,27,29,.72); }
+
+    .note{
+      font-size: 13.5px;
+      color: rgba(31,27,29,.70);
+      margin: 8px 0 0;
+    }
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items:stretch;
+    }
+    @media (min-width: 880px){
+      .contact-grid{ grid-template-columns: 1fr 1fr; gap: 16px; }
+    }
+    .contact-item{
+      display:flex;
+      gap: 12px;
+      align-items:flex-start;
+      padding: 12px;
+      background: rgba(255,255,255,.74);
+      border: 1px solid rgba(31,27,29,.08);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+    }
+    .contact-item h4{ margin:0 0 4px; font-size: 15px; }
+    .contact-item p{ margin:0; font-size: 14px; color: rgba(31,27,29,.74); word-break: break-word; }
+    .contact-item a{
+      color: rgba(31,27,29,.92);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(31,27,29,.26);
+    }
+    .contact-item a:hover{ border-bottom-color: rgba(31,27,29,.55); }
+
+    .address-box{
+      padding: 16px;
+      border-radius: var(--radius-lg);
+      background:
+        radial-gradient(340px 160px at 30% 30%, rgba(245,200,168,.20), transparent 70%),
+        rgba(255,255,255,.75);
+      border: 1px solid rgba(31,27,29,.08);
+      box-shadow: var(--shadow);
+    }
+    .address-box h4{
+      margin:0 0 6px;
+      font-size: 18px;
+      font-family: var(--title);
+    }
+    .address-box p{ margin:0 0 10px; color: rgba(31,27,29,.74); font-size: 14px; }
+
+    /* Badges */
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: rgba(242,167,190,.18);
+      border: 1px solid rgba(31,27,29,.06);
+      color: rgba(31,27,29,.82);
+    }
+    .badge i {
+      width: 8px; height: 8px;
+      border-radius: 999px;
+      background: var(--pink);
+      display: inline-block;
+    }
+
+    footer{
+      padding: 22px 0 82px;
+      border-top: 1px solid rgba(31,27,29,.06);
+      background: rgba(255,249,251,.65);
+      position: relative;
+      z-index: 2;
+    }
+    .footer-inner{
+      display:flex;
+      flex-direction:column;
+      gap: 8px;
+      color: rgba(31,27,29,.72);
+      font-size: 13.5px;
+    }
+    @media (min-width: 880px){
+      .footer-inner{ flex-direction:row; align-items:center; justify-content:space-between; }
+    }
+
+    /* Reveal */
+    .reveal{
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity .6s ease, transform .6s ease;
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible{
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce){
+      .reveal{ opacity: 1; transform: none; transition: none; }
+    }
+
+    /* Floating WhatsApp button */
+    .wa-float{
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 60;
+    }
+    .wa-btn{
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      display:grid;
+      place-items:center;
+      background: var(--wa);
+      border: 1px solid rgba(31,27,29,.12);
+      box-shadow: 0 16px 34px rgba(31,27,29,.14);
+      text-decoration:none;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      position:relative;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .wa-btn:hover{
+      transform: translateY(-2px);
+      background: var(--wa-dark);
+      box-shadow: 0 18px 38px rgba(31,27,29,.18);
+    }
+    .wa-btn:focus-visible{ outline:none; box-shadow: var(--ring), 0 16px 34px rgba(31,27,29,.14); }
+
+    .wa-btn::after{
+      content:"";
+      position:absolute;
+      inset:-10px;
+      border-radius: 24px;
+      background: rgba(37, 211, 102, .30);
+      opacity:.7;
+      transform: scale(0.92);
+      animation: pulse 1.8s ease-in-out infinite;
+      z-index:-1;
+    }
+    @keyframes pulse{
+      0%{ transform: scale(0.92); opacity:.65; }
+      60%{ transform: scale(1.12); opacity:.10; }
+      100%{ transform: scale(0.92); opacity:.65; }
+    }
+    @media (prefers-reduced-motion: reduce){
+      .wa-btn::after{ animation:none; }
+      .wa-btn{ transition:none; }
+    }
+
+    .svg{ width: 22px; height: 22px; display:block; }
+    section{ scroll-margin-top: 84px; }
+  </style>
+</head>
+
+<body>
+
+  <!-- Decoración floral lateral izquierda -->
+  <svg class="deco-left" viewBox="0 0 110 900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <!-- Rama vertical -->
+    <path d="M55 20 Q52 100 55 200 Q58 300 54 400 Q51 500 55 600 Q59 700 55 880" stroke="rgba(242,167,190,.30)" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/>
+
+    <!-- Flor 1 - grande arriba -->
+    <g transform="translate(55,90)">
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.55)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.50)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.45)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.50)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.45)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="7" fill="rgba(255,220,230,.95)"/>
+      <circle cx="0" cy="0" r="3.5" fill="rgba(242,167,190,.80)"/>
+    </g>
+
+    <!-- Hojita izquierda -->
+    <path d="M55 130 Q38 145 32 162" stroke="rgba(168,197,160,.45)" stroke-width="1.5" fill="none"/>
+    <ellipse cx="30" cy="165" rx="7" ry="11" fill="rgba(168,197,160,.35)" transform="rotate(-30 30 165)"/>
+
+    <!-- Flor 2 - pequeña -->
+    <g transform="translate(30,240)">
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.50)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.45)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.45)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.40)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.45)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="rgba(255,230,238,.95)"/>
+      <circle cx="0" cy="0" r="2.5" fill="rgba(242,167,190,.75)"/>
+    </g>
+
+    <!-- Ramita -->
+    <path d="M55 280 Q70 295 78 310" stroke="rgba(242,167,190,.30)" stroke-width="1.2" fill="none"/>
+    <circle cx="80" cy="313" r="3.5" fill="rgba(242,167,190,.45)"/>
+
+    <!-- Flor 3 - mediana -->
+    <g transform="translate(68,390)">
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.55)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.50)" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.45)" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.50)" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.45)" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.50)" transform="rotate(300)"/>
+      <circle cx="0" cy="0" r="6" fill="rgba(255,225,235,.95)"/>
+      <circle cx="0" cy="0" r="3" fill="rgba(242,167,190,.70)"/>
+    </g>
+
+    <!-- Hojitas -->
+    <path d="M55 440 Q40 455 35 470" stroke="rgba(168,197,160,.40)" stroke-width="1.2" fill="none"/>
+    <ellipse cx="33" cy="474" rx="6" ry="9" fill="rgba(168,197,160,.30)" transform="rotate(-25 33 474)"/>
+    <path d="M55 460 Q72 472 76 487" stroke="rgba(168,197,160,.35)" stroke-width="1.2" fill="none"/>
+    <ellipse cx="78" cy="490" rx="6" ry="9" fill="rgba(168,197,160,.28)" transform="rotate(20 78 490)"/>
+
+    <!-- Flor 4 - pequeña abajo -->
+    <g transform="translate(38,560)">
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.55)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.50)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.45)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.50)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.45)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="4.5" fill="rgba(255,235,215,.95)"/>
+      <circle cx="0" cy="0" r="2" fill="rgba(245,200,168,.70)"/>
+    </g>
+
+    <!-- Puntitos decorativos -->
+    <circle cx="20" cy="170" r="2.5" fill="rgba(242,167,190,.40)"/>
+    <circle cx="85" cy="210" r="2" fill="rgba(242,167,190,.35)"/>
+    <circle cx="15" cy="340" r="3" fill="rgba(242,167,190,.38)"/>
+    <circle cx="90" cy="480" r="2.5" fill="rgba(201,184,232,.45)"/>
+    <circle cx="25" cy="520" r="2" fill="rgba(242,167,190,.35)"/>
+    <circle cx="75" cy="640" r="3" fill="rgba(242,167,190,.38)"/>
+    <circle cx="30" cy="700" r="2" fill="rgba(242,167,190,.30)"/>
+    <circle cx="80" cy="750" r="2.5" fill="rgba(201,184,232,.35)"/>
+
+    <!-- Flor 5 - abajo -->
+    <g transform="translate(62,720)">
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.45)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.40)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.42)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.38)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.42)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5.5" fill="rgba(255,220,230,.95)"/>
+      <circle cx="0" cy="0" r="2.5" fill="rgba(242,167,190,.65)"/>
+    </g>
+
+    <!-- Hoja final -->
+    <path d="M55 800 Q38 818 34 836" stroke="rgba(168,197,160,.38)" stroke-width="1.2" fill="none"/>
+    <ellipse cx="32" cy="840" rx="6" ry="10" fill="rgba(168,197,160,.28)" transform="rotate(-20 32 840)"/>
+  </svg>
+
+  <!-- Decoración floral lateral derecha (espejo) -->
+  <svg class="deco-right" viewBox="0 0 110 900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <path d="M55 20 Q52 100 55 200 Q58 300 54 400 Q51 500 55 600 Q59 700 55 880" stroke="rgba(242,167,190,.30)" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/>
+    <g transform="translate(55,90)">
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.55)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.50)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.45)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.50)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-20" rx="10" ry="16" fill="rgba(242,167,190,.45)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="7" fill="rgba(255,220,230,.95)"/>
+      <circle cx="0" cy="0" r="3.5" fill="rgba(242,167,190,.80)"/>
+    </g>
+    <path d="M55 130 Q38 145 32 162" stroke="rgba(168,197,160,.45)" stroke-width="1.5" fill="none"/>
+    <ellipse cx="30" cy="165" rx="7" ry="11" fill="rgba(168,197,160,.35)" transform="rotate(-30 30 165)"/>
+    <g transform="translate(30,240)">
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.50)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.45)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.45)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.40)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-13" rx="7" ry="11" fill="rgba(242,167,190,.45)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="rgba(255,230,238,.95)"/>
+      <circle cx="0" cy="0" r="2.5" fill="rgba(242,167,190,.75)"/>
+    </g>
+    <path d="M55 280 Q70 295 78 310" stroke="rgba(242,167,190,.30)" stroke-width="1.2" fill="none"/>
+    <circle cx="80" cy="313" r="3.5" fill="rgba(242,167,190,.45)"/>
+    <g transform="translate(68,390)">
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.55)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.50)" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.45)" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.50)" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.45)" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="13" fill="rgba(201,184,232,.50)" transform="rotate(300)"/>
+      <circle cx="0" cy="0" r="6" fill="rgba(255,225,235,.95)"/>
+      <circle cx="0" cy="0" r="3" fill="rgba(242,167,190,.70)"/>
+    </g>
+    <path d="M55 440 Q40 455 35 470" stroke="rgba(168,197,160,.40)" stroke-width="1.2" fill="none"/>
+    <ellipse cx="33" cy="474" rx="6" ry="9" fill="rgba(168,197,160,.30)" transform="rotate(-25 33 474)"/>
+    <g transform="translate(38,560)">
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.55)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.50)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.45)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.50)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="6" ry="9" fill="rgba(245,200,168,.45)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="4.5" fill="rgba(255,235,215,.95)"/>
+      <circle cx="0" cy="0" r="2" fill="rgba(245,200,168,.70)"/>
+    </g>
+    <circle cx="20" cy="170" r="2.5" fill="rgba(242,167,190,.40)"/>
+    <circle cx="85" cy="210" r="2" fill="rgba(242,167,190,.35)"/>
+    <circle cx="15" cy="340" r="3" fill="rgba(242,167,190,.38)"/>
+    <circle cx="90" cy="480" r="2.5" fill="rgba(201,184,232,.45)"/>
+    <circle cx="25" cy="520" r="2" fill="rgba(242,167,190,.35)"/>
+    <circle cx="75" cy="640" r="3" fill="rgba(242,167,190,.38)"/>
+    <g transform="translate(62,720)">
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.45)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.40)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.42)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.38)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-14" rx="8" ry="12" fill="rgba(242,167,190,.42)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5.5" fill="rgba(255,220,230,.95)"/>
+      <circle cx="0" cy="0" r="2.5" fill="rgba(242,167,190,.65)"/>
+    </g>
+    <path d="M55 800 Q38 818 34 836" stroke="rgba(168,197,160,.38)" stroke-width="1.2" fill="none"/>
+    <ellipse cx="32" cy="840" rx="6" ry="10" fill="rgba(168,197,160,.28)" transform="rotate(-20 32 840)"/>
+  </svg>
+
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>
+            <p class="brand-title">Lic. Wanda Claucich</p>
+            <p class="brand-subtitle">Fonoaudióloga · Espacio Profesional Mihura</p>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#horarios">Horarios</a>
+          <a href="#como-funciona">¿Cómo funciona?</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <section class="hero-card reveal" aria-label="Presentación">
+          <span class="blob" aria-hidden="true"></span>
+          <span class="blob2" aria-hidden="true"></span>
+
+          <div class="kicker">
+            <span class="dot" aria-hidden="true"></span>
+            Atención infantil y adulta · Evaluación y tratamiento
+          </div>
+
+          <h1>Tu voz, tu lenguaje, tu bienestar.</h1>
+          <p class="hero-lead">
+            Soy <strong>Lic. Wanda Claucich</strong>, fonoaudióloga (UCA, 2022–2025).
+            Acompaño procesos de evaluación, diagnóstico y tratamiento en trastornos de la comunicación,
+            el lenguaje, el sistema fonoestomatognático y la audición, con un enfoque cálido y profesional.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/543434678186" target="_blank" rel="noopener">
+              <svg class="svg" viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="rgba(31,27,29,.85)" d="M19.11 17.54c-.22-.11-1.31-.65-1.52-.72-.2-.07-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.17-.48.06-.22-.11-.93-.34-1.77-1.09-.65-.58-1.09-1.29-1.22-1.51-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.07-.15.04-.28-.02-.39-.06-.11-.5-1.2-.69-1.64-.18-.44-.37-.38-.5-.39h-.43c-.15 0-.39.06-.59.28-.2.22-.78.76-.78 1.86s.8 2.17.91 2.32c.11.15 1.57 2.39 3.8 3.35.53.23.95.37 1.27.47.53.17 1.01.15 1.39.09.42-.06 1.31-.53 1.49-1.05.18-.52.18-.96.13-1.05-.05-.09-.2-.15-.42-.26z"/>
+                <path fill="rgba(31,27,29,.85)" d="M16.02 5.33c-5.92 0-10.74 4.82-10.74 10.74 0 1.88.49 3.71 1.42 5.32L5.2 26.67l5.42-1.42c1.56.85 3.32 1.3 5.4 1.3 5.92 0 10.74-4.82 10.74-10.74 0-5.92-4.82-10.74-10.74-10.74zm0 19.33c-1.86 0-3.53-.5-4.98-1.38l-.36-.21-3.21.84.86-3.12-.23-.38c-.93-1.5-1.42-3.1-1.42-4.92 0-4.93 4.01-8.94 8.94-8.94s8.94 4.01 8.94 8.94-4.01 8.94-8.94 8.94z"/>
+              </svg>
+              Reservar turno
+            </a>
+          </div>
+
+          <p class="note">Horario de atención: <strong>jueves 14 a 20 hs</strong>.</p>
+        </section>
+
+        <aside class="info-panel reveal" aria-label="Información rápida">
+          <div class="profile">
+            <img class="avatar-photo" src="wanda.jpg" alt="Foto de Lic. Wanda Claucich" />
+            <div>
+              <h2>Lic. Wanda Claucich</h2>
+              <p>Fonoaudióloga · UCA (2022–2025)</p>
+            </div>
+          </div>
+
+          <img class="hero-photo" src="wanda.jpg" alt="Lic. Wanda Claucich, Fonoaudióloga" />
+
+          <div class="mini-list" role="list">
+            <div class="mini-item" role="listitem">
+              <div class="icon" aria-hidden="true">🕒</div>
+              <div>
+                <strong>Horarios</strong>
+                <span>Jueves de 14 a 20 hs</span>
+              </div>
+            </div>
+
+            <div class="mini-item" role="listitem">
+              <div class="icon" aria-hidden="true">📍</div>
+              <div>
+                <strong>Consultorio</strong>
+                <span>Espacio Profesional Mihura</span>
+              </div>
+            </div>
+
+            <div class="mini-item" role="listitem">
+              <div class="icon" aria-hidden="true">💬</div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>343 467 8186</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <h3>Sobre mí</h3>
+          <p>Un espacio de escucha, claridad y acompañamiento, con objetivos concretos y seguimiento personalizado.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel reveal">
+          <p style="margin-top:0;color:rgba(31,27,29,.78);font-size:15.5px;">
+            <strong>Fonoaudióloga con orientación a la evaluación, diagnóstico y tratamiento</strong> de trastornos de la comunicación,
+            el lenguaje, el sistema fonoestomatognático y la audición, en población infantil y adulta.
+            Me caracterizo por la organización, responsabilidad y empatía con el paciente y su familia.
+          </p>
+
+          <div class="badges" aria-label="Especialidades">
+            <span class="badge"><i aria-hidden="true"></i> Evaluación</span>
+            <span class="badge" style="background: rgba(201,184,232,.18)"><i aria-hidden="true" style="background: var(--lilac)"></i> Diagnóstico</span>
+            <span class="badge" style="background: rgba(168,197,160,.18)"><i aria-hidden="true" style="background: var(--sage)"></i> Tratamiento</span>
+            <span class="badge" style="background: rgba(245,200,168,.18)"><i aria-hidden="true" style="background: var(--peach)"></i> Infanto-juvenil</span>
+            <span class="badge" style="background: rgba(201,184,232,.18)"><i aria-hidden="true" style="background: var(--lilac)"></i> Adultos</span>
+            <span class="badge" style="background: rgba(168,197,160,.18)"><i aria-hidden="true" style="background: var(--sage)"></i> Empatía y acompañamiento</span>
+          </div>
+        </div>
+
+        <div class="panel reveal" aria-label="Formación y enfoque">
+          <h4 style="font-family:var(--title);margin:0 0 8px;font-size:19px;">Formación y enfoque</h4>
+          <p style="margin:0;color:rgba(31,27,29,.74);font-size:14.5px;">
+            Licenciada en Fonoaudiología por la <strong>Universidad Católica Argentina</strong> (2022–2025).
+            Trabajo con un enfoque claro y cercano para que cada paciente y su familia entiendan el camino,
+            los objetivos y los avances.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <h3>Servicios</h3>
+          <p>Atención personalizada para niños, adolescentes y adultos.</p>
+        </div>
+      </div>
+
+      <div class="cards" role="list">
+        <article class="card reveal" role="listitem">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">🗣️</div>
+            <div>
+              <h4>Comunicación y lenguaje</h4>
+              <p>Abordaje de dificultades para expresarse, comprender y comunicarse con mayor seguridad.</p>
+            </div>
+          </div>
+          <span class="chip">Evaluación y seguimiento</span>
+        </article>
+
+        <article class="card reveal" role="listitem">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">🎙️</div>
+            <div>
+              <h4>Voz</h4>
+              <p>Orientación y tratamiento para el cuidado vocal, uso eficiente y hábitos saludables.</p>
+            </div>
+          </div>
+          <span class="chip">Higiene vocal</span>
+        </article>
+
+        <article class="card reveal" role="listitem">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">🧸</div>
+            <div>
+              <h4>Lenguaje infantil</h4>
+              <p>Acompañamiento en el desarrollo del lenguaje, articulación y comunicación en la infancia.</p>
+            </div>
+          </div>
+          <span class="chip">Infancia</span>
+        </article>
+
+        <article class="card reveal" role="listitem">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">🦷</div>
+            <div>
+              <h4>Sistema fonoestomatognático</h4>
+              <p>Evaluación de funciones orales y trabajo terapéutico según objetivos del caso.</p>
+            </div>
+          </div>
+          <span class="chip">Funciones orales</span>
+        </article>
+
+        <article class="card reveal" role="listitem">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">👂</div>
+            <div>
+              <h4>Audición</h4>
+              <p>Orientación y acompañamiento en dificultades auditivas y su impacto en la comunicación.</p>
+            </div>
+          </div>
+          <span class="chip">Comunicación + audición</span>
+        </article>
+
+        <article class="card reveal" role="listitem">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">🌿</div>
+            <div>
+              <h4>Tartamudez y fluidez</h4>
+              <p>Trabajo terapéutico para mejorar la fluidez y la confianza al hablar.</p>
+            </div>
+          </div>
+          <span class="chip">Fluidez</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="horarios" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <h3>Horarios y consultorio</h3>
+          <p>Atención en un entorno cálido y profesional.</p>
+        </div>
+      </div>
+
+      <div class="schedule">
+        <div class="highlight reveal">
+          <h4>Jueves de 14 a 20 hs</h4>
+          <p>Atención en <strong>Espacio Profesional Mihura</strong>.</p>
+
+          <div class="schedule-bullets">
+            <div class="bullet">
+              <div class="b-ico" aria-hidden="true">📍</div>
+              <div>
+                <strong>Dirección</strong>
+                <span>Gdor. Enrique Mihura 1438, E3106 Paraná, Entre Ríos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions" style="justify-content:flex-start; margin-top:12px;">
+            <a class="btn-maps"
+               href="https://www.google.com/maps/search/?api=1&query=Gdor.+Enrique+Mihura+1438%2C+E3106+Paran%C3%A1%2C+Entre+R%C3%ADos%2C+Argentina"
+               target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="rgba(31,27,29,.75)"/>
+              </svg>
+              Cómo llegar (Google Maps)
+            </a>
+          </div>
+        </div>
+
+        <div class="panel reveal" aria-label="Detalles">
+          <h4 style="font-family:var(--title);margin:0 0 10px;font-size:19px;">Detalles</h4>
+          <div class="schedule-bullets">
+            <div class="bullet">
+              <div class="b-ico" aria-hidden="true">🧾</div>
+              <div>
+                <strong>Modalidad</strong>
+                <span>Evaluación inicial y plan de tratamiento según necesidades.</span>
+              </div>
+            </div>
+            <div class="bullet">
+              <div class="b-ico" aria-hidden="true">👥</div>
+              <div>
+                <strong>Población</strong>
+                <span>Infantil y adulta.</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="note">Para reservar, escribime por WhatsApp (botón arriba o en Contacto).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <h3>¿Cómo funciona?</h3>
+          <p>Un proceso simple y ordenado, pensado para que te sientas acompañado desde el primer mensaje.</p>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <h4>Primer contacto</h4>
+          <p>Escribís por WhatsApp, me contás tu consulta y coordinamos el turno según disponibilidad.</p>
+        </div>
+
+        <div class="step reveal">
+          <h4>Evaluación</h4>
+          <p>Evaluación clínica orientada a identificar necesidades, fortalezas y objetivos.</p>
+        </div>
+
+        <div class="step reveal">
+          <h4>Diagnóstico</h4>
+          <p>Con la información recabada, definimos el diagnóstico y un plan claro de intervención.</p>
+        </div>
+
+        <div class="step reveal">
+          <h4>Tratamiento</h4>
+          <p>Trabajo terapéutico con seguimiento y acompañamiento al paciente y su familia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <h3>Contacto</h3>
+          <p>Escribime para consultar y reservar tu turno.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="panel reveal" aria-label="Canales de contacto">
+          <div class="contact-item">
+            <div class="card-icon" aria-hidden="true" style="background:rgba(168,197,160,.22);">💬</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>
+                <a href="https://wa.me/543434678186" target="_blank" rel="noopener">343 467 8186</a>
+              </p>
+            </div>
+          </div>
+
+          <div style="height:10px;"></div>
+
+          <div class="contact-item">
+            <div class="card-icon" aria-hidden="true" style="background:rgba(201,184,232,.24);">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>
+                <a href="mailto:wandaclaucich@gmail.com">wandaclaucich@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div style="height:10px;"></div>
+
+          <div class="contact-item">
+            <div class="card-icon" aria-hidden="true" style="background:rgba(245,200,168,.26);">📷</div>
+            <div>
+              <h4>Instagram</h4>
+              <p>
+                <a href="https://instagram.com/wanda.fono" target="_blank" rel="noopener">@wanda.fono</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-actions" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://wa.me/543434678186" target="_blank" rel="noopener">
+              Reservar turno
+            </a>
+          </div>
+        </div>
+
+        <div class="address-box reveal" aria-label="Dirección">
+          <h4>Dirección</h4>
+          <p><strong>Espacio Profesional Mihura</strong></p>
+          <p>Gdor. Enrique Mihura 1438, E3106 Paraná, Entre Ríos</p>
+
+          <div class="schedule-bullets" style="margin-top:12px;">
+            <div class="bullet">
+              <div class="b-ico" aria-hidden="true">🕒</div>
+              <div>
+                <strong>Atención</strong>
+                <span>Jueves de 14 a 20 hs</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;">
+            <a class="btn-maps"
+               href="https://www.google.com/maps/search/?api=1&query=Gdor.+Enrique+Mihura+1438%2C+E3106+Paran%C3%A1%2C+Entre+R%C3%ADos%2C+Argentina"
+               target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="rgba(31,27,29,.75)"/>
+              </svg>
+              Ver en Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--title);color:rgba(31,27,29,.86);">Lic. Wanda Claucich</strong>
+          <div style="margin-top:4px;">Fonoaudióloga · Espacio Profesional Mihura</div>
+        </div>
+        <div>
+          Matrícula profesional: <strong>MP. 526</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="wa-float" aria-label="Botón flotante de WhatsApp">
+    <a class="wa-btn" href="https://wa.me/543434678186" target="_blank" rel="noopener" aria-label="Abrir WhatsApp para reservar turno">
+      <svg class="svg" viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="rgba(255,255,255,.96)" d="M19.11 17.54c-.22-.11-1.31-.65-1.52-.72-.2-.07-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.17-.48.06-.22-.11-.93-.34-1.77-1.09-.65-.58-1.09-1.29-1.22-1.51-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.07-.15.04-.28-.02-.39-.06-.11-.5-1.2-.69-1.64-.18-.44-.37-.38-.5-.39h-.43c-.15 0-.39.06-.59.28-.2.22-.78.76-.78 1.86s.8 2.17.91 2.32c.11.15 1.57 2.39 3.8 3.35.53.23.95.37 1.27.47.53.17 1.01.15 1.39.09.42-.06 1.31-.53 1.49-1.05.18-.52.18-.96.13-1.05-.05-.09-.2-.15-.42-.26z"/>
+        <path fill="rgba(255,255,255,.96)" d="M16.02 5.33c-5.92 0-10.74 4.82-10.74 10.74 0 1.88.49 3.71 1.42 5.32L5.2 26.67l5.42-1.42c1.56.85 3.32 1.3 5.4 1.3 5.92 0 10.74-4.82 10.74-10.74 0-5.92-4.82-10.74-10.74-10.74zm0 19.33c-1.86 0-3.53-.5-4.98-1.38l-.36-.21-3.21.84.86-3.12-.23-.38c-.93-1.5-1.42-3.1-1.42-4.92 0-4.93 4.01-8.94 8.94-8.94s8.94 4.01 8.94 8.94-4.01 8.94-8.94 8.94z"/>
+      </svg>
+    </a>
+  </div>
+
+  <script>
+    (function(){
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced) return;
+
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[href^="#"]');
+        if (!a) return;
+        const id = a.getAttribute('href');
+        if (!id || id === "#") return;
+        const el = document.querySelector(id);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        history.pushState(null, '', id);
+      });
+    })();
+
+    (function(){
+      const els = Array.from(document.querySelectorAll('.reveal'));
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced){
+        els.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting){
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14, rootMargin: '0px 0px -8% 0px' });
+
+      els.forEach(el => io.observe(el));
+    })();
+  </script>
+</body>
+</html>
